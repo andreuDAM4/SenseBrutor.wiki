@@ -3,6 +3,7 @@
 
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
+- [Requirements](#requirements)
 - [Core Features](#core-features)
 - [Advanced Features](#advanced-features)
 - [Troubleshooting](#troubleshooting)
@@ -14,6 +15,12 @@ SenseBrutor is an application that allows you to download video and audio files 
 This app is for users who want to enjoy music without ads and wish to share it with others.
 ***
 ## Getting Started
+
+### Requirements
+
+### Access to the app
+
+### Login
 
 ***
 ## Core features
