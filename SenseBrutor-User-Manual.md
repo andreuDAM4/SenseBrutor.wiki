@@ -3,9 +3,14 @@
 
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
-- [Requirements](#requirements)
-- [Core Features](#core-features)
-- [Advanced Features](#advanced-features)
+> - [Requirements](#requirements)
+> - [Access to the app](#access-to-the-app)
+> - [Login](#login)
+- [Features](features)
+> - [Downloading media](#downloading-media)
+> - [Media Library](#media-library)
+> - [Settings](#settings)
+> - [About](#about)
 - [Troubleshooting](#troubleshooting)
 - [Resources](#resources)
 ***
@@ -23,10 +28,15 @@ This app is for users who want to enjoy music without ads and wish to share it w
 ### Login
 
 ***
-## Core features
+## Features
 
-***
-## Advanced Features
+### Downloading Media
+
+### Media Library
+
+### Settings
+
+### About
 
 ***
 ## Troubleshooting
