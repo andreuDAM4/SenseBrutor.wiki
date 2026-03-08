@@ -54,6 +54,7 @@ The easiest way to do so is to:
 
 6. Next, select which branch you would like to clone. As of 08/03/26, there is only one branch available.
 7. Finally, make sure that all previous information is correct (**Parent Directory, Clone name, Checkout Branch**) and give it a remote name. Press **Finish** button to clone the repository.
+
 <img src="https://drive.google.com/uc?id=1a7i2af8t5Dqh48uHFZBi8ebTe7V2Blds" width=50%>
 
 
@@ -75,7 +76,6 @@ To log into your account:
 3. If you want to keep logged in, select the checkbox **Recordarme**
 4. Press the button **Entrar**
 
-
 ***
 ## Features
 
@@ -84,7 +84,28 @@ To log into your account:
 
 ### Media Library
 
+---
+
 ### Settings
+To access the settings, go to **Editar > Configuración**.
+
+<img src="https://drive.google.com/uc?id=1R7PNMcbzZlH_xF-2efoRDJFmWASzy412" width=30%>
+
+Once there, you can find the following options:
+
+1. **Save To...**: Choose a directory to save your files to. To do so, click on **Seleccionar carpeta**. Notice how you can see on the white text field the currently selected folder. 
+<img src="https://drive.google.com/uc?id=1rdx33JaGg2aQC6F3GElsWgIX2di_kAQi" width=40%>
+
+2. **Create m3u file**: Select this checkbox if you wish to create a playlist. 
+<img src="https://drive.google.com/uc?id=13BMXFvOGX2RPheaePWXPgiDBPANsNy_Y" width=40%>
+
+3. **Limit download speed**: Select desired maximum download speed in KB/s. If you select 0, your download speed will be unlimited.
+<img src="https://drive.google.com/uc?id=1puWQmMNxjGCuq1iPdg3wB0lSN_M97U3S" width=40%>
+
+4. **yt-dlp path**: Click on **Seleccionar carpeta** and choose the yt-dlp.exe file so the application can download the requested media. Notice how you can see on the white text field the currently selected file.
+<img src="https://drive.google.com/uc?id=1pWZPi_Klse76TIrtGW2_963FUOSyliZA" width=40%>
+
+---
 
 ### About
 <img src="https://drive.google.com/uc?id=1sayOWhlb9ycUufHTNJTpMo-KeHoy2_o0" width=40%>
@@ -99,6 +120,10 @@ To access extra information about the app:
 ### DIMediaNetPollingComponent can't be found
 If your app is unable to find the DIMediaNetPollingComponent, go to its [GitHub page](https://github.com/andreuDAM4/SenseBrutorDIMediaNetPollingComponent) and add the project manually to your IDE. To do so, follow the same steps as in [Installing and Running the app](#installing-and-running-the-app).
 
+### Download not working
+<img src="https://drive.google.com/uc?id=1M3ueaah9JvWyfD7biOrqxjV42tJg1Ui3" width=20%>
+
+If you get an error message after pressing the **Descargar** button, make sure that the application can find yt-dlp on your computer. To do so, first download yt-dlp from [here](https://github.com/yt-dlp/yt-dlp). Then, go to [Settings](#settings) and choose the right path to the program. 
 
 ***
 ## Resources
