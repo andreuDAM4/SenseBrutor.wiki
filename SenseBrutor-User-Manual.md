@@ -14,11 +14,16 @@
     - [Other Features](#other-features)
 - [Troubleshooting](#troubleshooting)
 - [Resources](#resources)
+
+
 ***
 ## Introduction
 SenseBrutor is an application that allows you to download video and audio files to your computer. You can download them directly from popular video platforms, or you can check what other users have uploaded to our shared server. What’s more, you can also upload your media so others can find them.
 
 This app is for users who want to enjoy music without ads and wish to share it with others.
+
+[*Back to top*](#sensebrutor-user-manual)
+
 ***
 ## Getting Started
 
@@ -34,6 +39,8 @@ To run this application, you need:
     * **DIMediaNetPollingComponent**: if this dependency does not work, please check the [Troubleshooting](#troubleshooting) section
 * **yt-dlp**: can be downloaded from [here](https://github.com/yt-dlp/yt-dlp)
 * Recommended: an IDE, in our case **Apache NetBeans 27**
+
+[*Back to top*](#sensebrutor-user-manual)
 
 ---
 
@@ -67,6 +74,8 @@ The easiest way to do so is to:
 1. Run the app by running your project. You can either press the corresponding button (see below), use the key **F6** or go to the menu item **Run > Run project**
 <img src="https://drive.google.com/uc?id=1qhfpo00MmScTqu_vJza79_tzRx7cZqob" width=50%>
 
+[*Back to top*](#sensebrutor-user-manual)
+
 --- 
 ### Login
 <img src="https://drive.google.com/uc?id=1tZ9b5WYnSyjEE4fC3J1gTlp-IEIF6o7r" width=40%>
@@ -76,6 +85,8 @@ To log into your account:
 2. Write your password on the **Contraseña** box
 3. If you want to keep logged in, select the checkbox **Recordarme**
 4. Press the button **Entrar**
+
+[*Back to top*](#sensebrutor-user-manual)
 
 ***
 ## Features
@@ -96,6 +107,8 @@ Then, to download your media:
 
 If you have trouble with your download, visit the [Troubleshooting](#troubleshooting) section.
 
+[*Back to top*](#sensebrutor-user-manual)
+
 ---
 
 ### Media Library
@@ -103,7 +116,7 @@ If you have trouble with your download, visit the [Troubleshooting](#troubleshoo
 
 In this screen you can interact with all the available media, both locally and in the server. You will be able to see all the media, filter it and upload and download any media you wish. 
 
-1. First, you can filter media by its location, format or name:
+1. **Filters**: you can filter media by its location, format or name:
     * **Filter by location**: Select the location from the drop down menu: **All, Local, Remote or Both**. Both will show files that are present both locally and in the server. 
     <img src ="https://drive.google.com/uc?id=1faaDcBjJakrAynSrp_RFewmeO2nWAncf" width=40%>
 
@@ -112,6 +125,34 @@ In this screen you can interact with all the available media, both locally and i
 
     * **Filter by name**: Write in **Buscar por nombre** the filename you want to search. Results will appear as you write.
     <img src ="https://drive.google.com/uc?id=1JR1kybfrW2Eo819xUvqbFJvUUa_oNAT8" width=40%>
+
+2. **Upload**: You can upload local files to the server. To do so:
+
+    <img src="https://drive.google.com/uc?id=1UR3ri8uuQOe3F6m8_-dNIP0x3CpRaujW" width=40%>
+
+    1. Select a local file.
+    2. Press **Subir**
+    3. Once the upload is finished, will receive a confirmation message.
+
+3. **Download**: You can download remote files to your personal computer. To do so:
+
+    <img src="https://drive.google.com/uc?id=1Kj3Ozb4o3QHLSw1PZZwLjE7cxcYbAbOK" width=40%>
+
+    1. Select a remote media file. 
+    2. Press **Descargar**.
+    3. Once the download is finished, you will receive a confirmation message.
+
+4. **Delete**: Delete a file from your computer by:
+
+    <img src="https://drive.google.com/uc?id=12JAPAjRc-2P_IY6mBEAjnDRogD8BQc1B" width=40%>
+    
+    1. Select a local file.
+    2. Press **Eliminar**.
+    3. A confirmation message will pop up. If you wish to continue, press **Yes**.
+    4. Once the file has been deleted, you will receive a confirmation message.
+
+[*Back to top*](#sensebrutor-user-manual)
+
 ---
 
 ### Settings
@@ -133,6 +174,8 @@ Once there, you can find the following options:
 4. **yt-dlp path**: Click on **Seleccionar carpeta** and choose the yt-dlp.exe file so the application can download the requested media. Notice how you can see on the white text field the currently selected file.
 <img src="https://drive.google.com/uc?id=1pWZPi_Klse76TIrtGW2_963FUOSyliZA" width=40%>
 
+[*Back to top*](#sensebrutor-user-manual)
+
 ---
 
 ### About
@@ -142,6 +185,8 @@ To access extra information about the app:
 1. Go to **Ayuda** on the menu bar
 2. Click on the option **Acerca de**
 
+[*Back to top*](#sensebrutor-user-manual)
+
 ---
 ### Other Features
 * Log out: to log out, go to **Archivo > Cerrar sesión**
@@ -149,6 +194,8 @@ To access extra information about the app:
 
 * Exit: to exit the application, go to **Archivo > Salir**
 <img src="https://drive.google.com/uc?id=1HyWGSrCKpX55XcOKcTnEVtYYB4RsmgiG" width=40%>
+
+[*Back to top*](#sensebrutor-user-manual)
 
 ***
 ## Troubleshooting
@@ -160,6 +207,8 @@ If your app is unable to find the DIMediaNetPollingComponent, go to its [GitHub 
 <img src="https://drive.google.com/uc?id=1M3ueaah9JvWyfD7biOrqxjV42tJg1Ui3" width=20%>
 
 If you get an error message after pressing the **Descargar** button, make sure that the application can find yt-dlp on your computer. To do so, first download yt-dlp from [here](https://github.com/yt-dlp/yt-dlp). Then, go to [Settings](#settings) and choose the right path to the program. 
+
+[*Back to top*](#sensebrutor-user-manual)
 
 ***
 ## Resources
