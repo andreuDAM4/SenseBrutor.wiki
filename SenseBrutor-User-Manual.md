@@ -83,6 +83,21 @@ To log into your account:
 ### Downloading Media
 <img src="https://drive.google.com/uc?id=1V9xi20FerR664MbBu6mHaSRzNbPiZk-7" width=40%>
 
+Once you log into the application, you access the download panel. Before starting your download, check the Settings panel to ensure that all information is correct. You can learn more about this screen [here](#settings).
+
+Then, to download your media:
+1. Paste de URL to your media on the corresponding text field.
+2. Choose the format you wish to download (Best, MP4 or MP3) from from the **Formato** drop down menu.
+3. Press **Descargar** button
+4. Wait until the progress bar reaches 100% and you get the following message: **Finalizado**
+5. A new button will appear, **Reproducir**. Press it to play the media with the default app in your computer for the chosen format.
+
+<img src="https://drive.google.com/uc?id=1JoorFhjdJWh6pmnAc-4DxJzaZ0u7_2mM" width=40%>
+
+If you have trouble with your download, visit the [Troubleshooting](#troubleshooting) section.
+
+---
+
 ### Media Library
 
 ---
