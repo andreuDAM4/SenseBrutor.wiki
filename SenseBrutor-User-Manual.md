@@ -25,11 +25,38 @@ This app is for users who want to enjoy music without ads and wish to share it w
 
 ### Access to the app
 
-1. Clone the repository into your computer.
-2. Run the app
+* Clone the repository into your computer.
+The easiest way to do so is to:
+1. Open the repository
+2. Click on the green button **Code** 
+<img src="https://drive.google.com/uc?id=156-vF1dBKp4YY04u6WKMhhlxTeLOLXWW" width=50%>
 
+3. Copy the link to the repository by clicking on the corresponding symbol or by selecting the URL and using key combination ctrl + c
+<img src="https://drive.google.com/uc?id=1I8Q2ZYBleT_PndVmBFxfw7gBg3N_brwm" width=50%>
+
+4. Then, clone the repository using your IDE. For example, if using NetBeans, go to **Team > Git > Clone...**
+<img src="https://drive.google.com/uc?id=1Uxwpf0dLjFKFgLBxj4qLyyML_0cgQqUU" width=50%>
+
+5. Set up the cloning preferences. First, add the URL to the repository. Then, if you want to access with your GitHub account, introduce your credentials. If not, you will access anonymously. You might configure a proxy for acces, but this step is not necessary. Finally, select the folder where this repository should be saved. 
+
+6. Next, select which branch you would like to clone. As of 08/03/26, there is only one branch available.
+
+7. Finally, make sure that all previous information is correct (**Parent Directory, Clone name, Checkout Branch**) and give it a remote name. Press **Finish** button to clone the repository.
+
+<img src="https://drive.google.com/uc?id=1a7i2af8t5Dqh48uHFZBi8ebTe7V2Blds" width=50%>
+
+
+***If using a different IDE, please refer to their corresponding guides to clone a project***
+
+---
+* Run the app
+
+1. Run the app by running your project. You can either press the corresponding button (see below), use the key **F6** or go to the menu item **Run > Run project**
+<img src="https://drive.google.com/uc?id=1qhfpo00MmScTqu_vJza79_tzRx7cZqob" width=50%>
+
+--- 
 ### Login
-<img src="https://drive.google.com/uc?id=1tZ9b5WYnSyjEE4fC3J1gTlp-IEIF6o7r" width=30%>
+<img src="https://drive.google.com/uc?id=1tZ9b5WYnSyjEE4fC3J1gTlp-IEIF6o7r" width=40%>
 
 To log into your account:
 1. Write your email on the **Email** box
@@ -42,14 +69,14 @@ To log into your account:
 ## Features
 
 ### Downloading Media
-<img src="https://drive.google.com/uc?id=1V9xi20FerR664MbBu6mHaSRzNbPiZk-7" width=30%>
+<img src="https://drive.google.com/uc?id=1V9xi20FerR664MbBu6mHaSRzNbPiZk-7" width=40%>
 
 ### Media Library
 
 ### Settings
 
 ### About
-<img src="https://drive.google.com/uc?id=1sayOWhlb9ycUufHTNJTpMo-KeHoy2_o0" width=30%>
+<img src="https://drive.google.com/uc?id=1sayOWhlb9ycUufHTNJTpMo-KeHoy2_o0" width=40%>
 
 To access extra information about the app:
 1. Go to **Ayuda** on the menu bar
@@ -63,6 +90,8 @@ To access extra information about the app:
 [Basic Syntax](https://www.markdownguide.org/basic-syntax/)
 
 [Extended Syntax](https://www.markdownguide.org/extended-syntax/)
+
+[How to Add an Image from Google Drive to GitHub Readme.md: Fixing Shared Link Display Issues](https://www.codestudy.net/blog/add-image-to-github-readme-md-from-google-drive/#step-by-step-conversion)
 
 [How to Resize an Image in Github README.md (i.e. Github Flavored Markdown)](https://gist.github.com/stevecondylios/dcadb4fc73e63f27a3bbcf17e52058bf)
 
