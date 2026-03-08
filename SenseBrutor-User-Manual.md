@@ -11,6 +11,7 @@
     - [Media Library](#media-library)
     - [Settings](#settings)
     - [About](#about)
+    - [Other Features](#other-features)
 - [Troubleshooting](#troubleshooting)
 - [Resources](#resources)
 ***
@@ -113,6 +114,14 @@ Once there, you can find the following options:
 To access extra information about the app:
 1. Go to **Ayuda** on the menu bar
 2. Click on the option **Acerca de**
+
+---
+### Other Features
+* Log out: to log out, go to **Archivo > Cerrar sesión**
+<img src="https://drive.google.com/uc?id=1-nkE2Xk8e_tXV3ggZIAv5MzSKprqQy5G" width=40%>
+
+* Exit: to exit the application, go to **Archivo > Salir**
+<img src="https://drive.google.com/uc?id=1HyWGSrCKpX55XcOKcTnEVtYYB4RsmgiG" width=40%>
 
 ***
 ## Troubleshooting
