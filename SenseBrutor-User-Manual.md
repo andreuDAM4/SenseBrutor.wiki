@@ -3,14 +3,14 @@
 
 - [Introduction](#introduction)
 - [Getting Started](#getting-started)
-> - [Requirements](#requirements)
-> - [Access to the app](#access-to-the-app)
-> - [Login](#login)
+    - [Requirements](#requirements)
+    - [Installing and Running the app](#installing-and-running-the-app)
+    - [Login](#login)
 - [Features](features)
-> - [Downloading media](#downloading-media)
-> - [Media Library](#media-library)
-> - [Settings](#settings)
-> - [About](#about)
+    - [Downloading media](#downloading-media)
+    - [Media Library](#media-library)
+    - [Settings](#settings)
+    - [About](#about)
 - [Troubleshooting](#troubleshooting)
 - [Resources](#resources)
 ***
@@ -22,33 +22,44 @@ This app is for users who want to enjoy music without ads and wish to share it w
 ## Getting Started
 
 ### Requirements
+To run this application, you need:
 
-### Access to the app
+* **Java 24** or later
+* Apache **Maven**
+* **Git**
+* Dependencies: 
+    * **Jackson Core 3.0.0-rc4**: should be automatically downloaded when building the project
+    * **Jackson Databind 3.0.0-rc4**: should be automatically downloaded when building the project
+    * **DIMediaNetPollingComponent**: if this dependency does not work, please check the [Troubleshooting](#troubleshooting) section
+* **yt-dlp**: can be downloaded from [here](https://github.com/yt-dlp/yt-dlp)
+* Recommended: an IDE, in our case **Apache NetBeans 27**
 
-* Clone the repository into your computer.
+---
+
+### Installing and Running the app
+
+* Clone the repository to your computer.
 The easiest way to do so is to:
-1. Open the repository
+1. Open the repository page
 2. Click on the green button **Code** 
 <img src="https://drive.google.com/uc?id=156-vF1dBKp4YY04u6WKMhhlxTeLOLXWW" width=50%>
 
-3. Copy the link to the repository by clicking on the corresponding symbol or by selecting the URL and using key combination ctrl + c
+3. Copy the link to the repository by clicking on the corresponding symbol or by selecting the URL and using key combination **Ctrl + C**
 <img src="https://drive.google.com/uc?id=1I8Q2ZYBleT_PndVmBFxfw7gBg3N_brwm" width=50%>
 
 4. Then, clone the repository using your IDE. For example, if using NetBeans, go to **Team > Git > Clone...**
 <img src="https://drive.google.com/uc?id=1Uxwpf0dLjFKFgLBxj4qLyyML_0cgQqUU" width=50%>
 
-5. Set up the cloning preferences. First, add the URL to the repository. Then, if you want to access with your GitHub account, introduce your credentials. If not, you will access anonymously. You might configure a proxy for acces, but this step is not necessary. Finally, select the folder where this repository should be saved. 
+5. Set up the cloning preferences. First, add the URL to the repository. Then, if you want to access with your GitHub account, introduce your credentials. If not, you will access anonymously. You might configure a proxy for access, but this step is not necessary. Finally, select the folder where this repository should be saved. 
 
 6. Next, select which branch you would like to clone. As of 08/03/26, there is only one branch available.
-
 7. Finally, make sure that all previous information is correct (**Parent Directory, Clone name, Checkout Branch**) and give it a remote name. Press **Finish** button to clone the repository.
-
 <img src="https://drive.google.com/uc?id=1a7i2af8t5Dqh48uHFZBi8ebTe7V2Blds" width=50%>
 
 
 ***If using a different IDE, please refer to their corresponding guides to clone a project***
 
----
+
 * Run the app
 
 1. Run the app by running your project. You can either press the corresponding button (see below), use the key **F6** or go to the menu item **Run > Run project**
@@ -84,6 +95,10 @@ To access extra information about the app:
 
 ***
 ## Troubleshooting
+
+### DIMediaNetPollingComponent can't be found
+If your app is unable to find the DIMediaNetPollingComponent, go to its [GitHub page](https://github.com/andreuDAM4/SenseBrutorDIMediaNetPollingComponent) and add the project manually to your IDE. To do so, follow the same steps as in [Installing and Running the app](#installing-and-running-the-app).
+
 
 ***
 ## Resources
