@@ -99,7 +99,19 @@ If you have trouble with your download, visit the [Troubleshooting](#troubleshoo
 ---
 
 ### Media Library
+<img src="https://drive.google.com/uc?id=1uQmOfK_postNK5LGX8-PVP9o9X8Itdey" width=40%>
 
+In this screen you can interact with all the available media, both locally and in the server. You will be able to see all the media, filter it and upload and download any media you wish. 
+
+1. First, you can filter media by its location, format or name:
+    * **Filter by location**: Select the location from the drop down menu: **All, Local, Remote or Both**. Both will show files that are present both locally and in the server. 
+    <img src ="https://drive.google.com/uc?id=1faaDcBjJakrAynSrp_RFewmeO2nWAncf" width=40%>
+
+    * **Filter by format**: Choose from the list what format you want to filter by. *Note: this feature will be updated to only show media types*
+    <img src ="https://drive.google.com/uc?id=1Sj_Zhv9M6Z6fGvrSd0qOPzWGKA9CzXzk" width=40%>
+
+    * **Filter by name**: Write in **Buscar por nombre** the filename you want to search. Results will appear as you write.
+    <img src ="https://drive.google.com/uc?id=1JR1kybfrW2Eo819xUvqbFJvUUa_oNAT8" width=40%>
 ---
 
 ### Settings
